@@ -1,0 +1,6 @@
+{
+  "name": "صدى ورؤية",
+  "description": "استوديو إبداعي باللغة العربية لتحويل النص إلى كلام وحوارات صوتية طبيعية، وتوليد مقاطع فيديو سينمائية من النص.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
